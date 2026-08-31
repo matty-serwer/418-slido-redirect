@@ -1,0 +1,7 @@
+{
+  "name": "418-slido-redirect",
+  "private": true,
+  "dependencies": {
+    "@vercel/edge-config": "latest"
+  }
+}
